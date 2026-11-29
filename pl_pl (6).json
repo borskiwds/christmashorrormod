@@ -1,0 +1,12 @@
+{
+  "itemGroup.mroczne_swieta": "Mroczne Święta",
+  "item.mroczne_swieta.cursed_candy_cane": "Przeklęta Laska Cukrowa",
+  "item.mroczne_swieta.krampus_rod": "Rózga Krampusa",
+  "block.mroczne_swieta.cursed_present": "Przeklęty Prezent",
+  "entity.mroczne_swieta.krampus": "Krampus",
+  "message.mroczne_swieta.krampus_comes": "Dzwonki ucichły. Coś idzie przez śnieg...",
+  "subtitles.mroczne_swieta.bells": "Dzwonki w oddali",
+  "subtitles.mroczne_swieta.krampus_ambient": "Krampus warczy",
+  "subtitles.mroczne_swieta.krampus_hurt": "Krampus ryczy",
+  "subtitles.mroczne_swieta.present_scare": "Prezent budzi się"
+}

@@ -1,0 +1,12 @@
+{
+  "itemGroup.mroczne_swieta": "Dark Christmas",
+  "item.mroczne_swieta.cursed_candy_cane": "Cursed Candy Cane",
+  "item.mroczne_swieta.krampus_rod": "Krampus' Switch",
+  "block.mroczne_swieta.cursed_present": "Cursed Present",
+  "entity.mroczne_swieta.krampus": "Krampus",
+  "message.mroczne_swieta.krampus_comes": "The bells fell silent. Something is walking through the snow...",
+  "subtitles.mroczne_swieta.bells": "Bells in the distance",
+  "subtitles.mroczne_swieta.krampus_ambient": "Krampus growls",
+  "subtitles.mroczne_swieta.krampus_hurt": "Krampus roars",
+  "subtitles.mroczne_swieta.present_scare": "Present awakens"
+}

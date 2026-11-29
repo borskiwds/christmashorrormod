@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mroczne_swieta",
+  "version": "${version}",
+  "name": "Mroczne Święta",
+  "description": "Świąteczny horror: Krampus, przeklęte prezenty, dzwonki w ciemności i śnieg, który wcale nie jest cichy.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "icon": "assets/mroczne_swieta/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.mroczneswieta.MroczneSwieta"],
+    "client": ["pl.mroczneswieta.client.MroczneSwietaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

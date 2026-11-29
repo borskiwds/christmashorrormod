@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "mroczne_swieta:item/cursed_candy_cane" } }

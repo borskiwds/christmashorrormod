@@ -1,0 +1,6 @@
+{
+  "bells": { "sounds": ["mroczne_swieta:bells"], "subtitle": "subtitles.mroczne_swieta.bells" },
+  "krampus_ambient": { "sounds": ["mroczne_swieta:krampus_ambient"], "subtitle": "subtitles.mroczne_swieta.krampus_ambient" },
+  "krampus_hurt": { "sounds": ["mroczne_swieta:krampus_hurt"], "subtitle": "subtitles.mroczne_swieta.krampus_hurt" },
+  "present_scare": { "sounds": ["mroczne_swieta:present_scare"], "subtitle": "subtitles.mroczne_swieta.present_scare" }
+}
